@@ -1,0 +1,6 @@
+{
+  "name": "ViewTube - Video Sharing & Creator Platform",
+  "description": "A feature-rich YouTube clone with custom player, shorts, creator studio, nested comments, playlists, channels, subscriptions, and dark/light themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
